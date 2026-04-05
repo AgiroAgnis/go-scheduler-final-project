@@ -1,0 +1,31 @@
+# Бинарные файлы
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+scheduler_server
+
+# Файл БД
+*.db
+
+# Тестовые артефакты
+*.test
+*.out
+
+# Логи
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# dotenv 
+.env
