@@ -1,0 +1,9 @@
+.git
+.github
+tests/
+*.db
+*.log
+scheduler_server
+*.md
+.env
+.gitignore
